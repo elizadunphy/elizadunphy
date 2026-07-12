@@ -6,4 +6,4 @@ Using data to solve real-world operational and reporting challenges.
 
 ## About
 
-This GitHub showcases practical projects using SQL, Python, Power BI and Excel to analyse data, build dashboards and communicate insights.
+This GitHub showcases practical analytics projects using SQL, Python, Power BI and Excel to solve reporting and operational challenges.
