@@ -15,8 +15,3 @@ Operations & Data Professional with experience in higher education, governance a
 - 🏥 Irish Hospital Waiting List Analysis
 - 🤖 Robotic Surgery Audit Analytics
 - 📊 Governance Coordination Tracker
-
-## Currently Learning
-- Applied AI
-- Advanced SQL
-- Power BI
