@@ -1,4 +1,4 @@
-# Hi, I'm Elizabeth 👋
+# Hi, I'm Elizabeth 
 
 Operations & Data Professional | Higher Education | Governance | SQL | Python | Power BI
 
