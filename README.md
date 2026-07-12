@@ -15,3 +15,9 @@ Operations & Data Professional with experience in higher education, governance a
 - 🏥 Irish Hospital Waiting List Analysis
 - 🤖 Robotic Surgery Audit Analytics
 - 📊 Governance Coordination Tracker
+
+## Current Projects
+- 📊 Student Performance Analysis
+- 🏥 Irish Hospital Waiting List Analysis *(in development)*
+- 🤖 Robotic Surgery Audit Analytics *(coming soon)*
+- 📈 Governance Coordination Tracker *(coming soon)*
