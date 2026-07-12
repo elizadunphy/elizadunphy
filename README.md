@@ -1,3 +1,3 @@
-## Hi, I'm Elizabeth 👋
+## Hi, I'm Elizabeth
 
-Exploring real-world problems through data analysis, reporting and visualisation.
+Applying data analysis to improve reporting, governance and decision-making.
