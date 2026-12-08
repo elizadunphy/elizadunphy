@@ -1,9 +1,11 @@
-# Hi, I'm Elizabeth 
+# Hi, I'm Elizabeth
 
-Operations & Data Professional | Higher Education | Governance | SQL | Python | Power BI
+Technology & Data Professional | Higher Education | Governance | SQL | Python | Power BI
 
-Using data to solve real-world operational and reporting challenges.
+Using data and technology to solve real-world challenges.
 
 ## About
 
-This GitHub showcases practical analytics projects using SQL, Python, Power BI and Excel to solve reporting and operational challenges.
+I am a technology and data professional with a background in IT, higher education and governance, currently pursuing postgraduate studies in Big Data Analytics and Artificial Intelligence.
+
+My portfolio showcases practical projects in data analytics, machine learning, business intelligence and data visualisation, with a particular interest in healthcare, research and education.
