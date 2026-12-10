@@ -8,4 +8,4 @@ Using data and technology to solve real-world challenges.
 
 I am a technology and data professional with a background in IT, higher education and governance, currently pursuing postgraduate studies in Big Data Analytics and Artificial Intelligence.
 
-My portfolio showcases practical projects in data analytics, machine learning, business intelligence and data visualisation, with a particular interest in healthcare, research and education.
+My portfolio showcases practical projects in data analytics, machine learning, business intelligence and data visualisation, with a particular interest in healthcare and education.
