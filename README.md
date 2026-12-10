@@ -1,6 +1,6 @@
 # Hi, I'm Elizabeth
 
-Technology & Data Professional | Higher Education | Governance | SQL | Python | Power BI
+Technology & Data Professional | Higher Education | Data Analytics & AI | SQL | Python | Power BI
 
 Using data and technology to solve real-world challenges.
 
