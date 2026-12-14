@@ -1,11 +1,13 @@
-# Hi, I'm Elizabeth
+Data Analytics & AI | Programme Coordination & Operations | Higher Education | Python | SQL | Power BI
 
-Technology & Data Professional | Higher Education | Data Analytics & AI | SQL | Python | Power BI
+About
 
-Using data and technology to solve real-world challenges.
+I have a professional background spanning technology, higher and professional education, programme coordination and operations.
 
-## About
+I hold a BSc in Applied Data Technologies with Distinction and am currently pursuing postgraduate studies in Big Data Analytics and Artificial Intelligence at Atlantic Technological University (ATU).
 
-I am a technology and data professional with a background in IT, higher education and governance. I hold a BSc in Applied Data Technologies with Distinction and am currently pursuing postgraduate studies in Big Data Analytics and Artificial Intelligence.
+My portfolio showcases practical projects in data analytics, machine learning, explainable AI, business intelligence and data visualisation, with a particular interest in the application of AI within healthcare.
 
-My portfolio showcases practical projects in data analytics, machine learning, explainable AI, business intelligence and data visualisation, with a particular interest in healthcare research, clinical audit, patient safety and responsible AI.
+Professional Portfolio
+
+View my professional portfolio
